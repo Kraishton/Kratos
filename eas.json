@@ -1,0 +1,12 @@
+{
+  "cli": {
+    "version": ">= 19.0.1"
+  },
+  "build": {
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}
